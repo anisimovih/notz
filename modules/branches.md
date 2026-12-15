@@ -20,4 +20,4 @@ Gated from root `AGENTS.md` → Branches and PRs, which holds only project speci
 
 ## Finalizing a large feature
 
-Run the docs pass per top-level docs subtree it touched, one fresh sub-agent each (no sub-agents: one subtree at a time, re-reading only that chain), given only root `AGENTS.md`, that subtree's `AGENTS.md` chain, and the specs or plans to lift from; each edits only its subtree and does not commit. The orchestrator then deletes the specs and plans, updates the landed-specs index if the project keeps one, files remaining follow-ups in the backlog, commits, and has one reviewer check the whole doc diff.
+Run the DOX pass per top-level DOX subtree it touched, one fresh sub-agent each (no sub-agents: one subtree at a time, re-reading only that chain), given only root `AGENTS.md`, that subtree's `AGENTS.md` chain, and the specs or plans to lift from; each edits only its subtree and does not commit. The orchestrator then deletes the specs and plans, updates the landed-specs index if the project keeps one, files remaining follow-ups in the backlog, commits, and has one reviewer check the whole doc diff.

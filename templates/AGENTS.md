@@ -43,6 +43,6 @@
 
 <!-- One line per AGENTS_*.md this file gates. -->
 
-## Child Index
+## Child DOX Index
 
 This project is not yet indexed. Scan the project, create child `AGENTS.md` files where a folder is a durable boundary with its own rules, and replace this message with one line per direct child.

@@ -1,6 +1,8 @@
 # Notz
 
-An `AGENTS.md` framework for AI coding agents, extended from [DOX](https://github.com/agent0ai/dox). DOX is docs; Notz is notes — what an agent cannot get from the code: intent, contracts, hazards, decisions and the alternatives they beat.
+**Notz = [DOX](https://github.com/agent0ai/dox) + extensions.** An `AGENTS.md` framework for AI coding agents. DOX is docs; Notz is notes — what an agent cannot get from the code: intent, contracts, hazards, decisions and the alternatives they beat.
+
+Notz keeps DOX's terms (DOX pass, Child DOX Index), so a repository already using DOX upgrades by adding the synced block — no heading renames.
 
 This repo is my source of truth for it: the shared rules I install into every repository, plus opt-in modules and templates. Not a runtime dependency — each repository keeps a committed copy, pinned to a commit of this repo.
 
@@ -9,7 +11,7 @@ Based on [agent0ai/dox](https://github.com/agent0ai/dox) by Agent Zero (MIT), st
 ## What it adds to DOX
 
 - **Reading by activity:** lookups and reviews read less than edits; delegated-edit handoff.
-- **What belongs in `AGENTS.md`:** a test for every line (and every code comment), a size signal, a "leave in code" list.
+- **What belongs in DOX:** a test for every line (and every code comment), a size signal, a "leave in code" list.
 - **Decisions and specs:** durable decisions live in `AGENTS.md`; specs are lifted and deleted on landing; optional landed-specs index; rejected alternatives in one line.
 - **Reference files** (`AGENTS_<TOPIC>.md`) behind explicit gates.
 - **Fixes prevent their repeat**, `(user, date)` tags for user rules, stricter closeout.

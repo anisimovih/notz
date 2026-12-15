@@ -31,7 +31,7 @@ Modules are opt-in. A synced payload is the file's text exactly: for core, every
 4. Write: core block at the top of root `AGENTS.md` (or `templates/AGENTS.md` with the block filled in, if there was none); existing content below `notz:end` minus the approved deletions; modules; `LICENSE-NOTZ`.
 5. In the project section, add a gate line for each module and project reference file and list them under Reference Files; delete template sections and placeholders for modules not installed.
 6. Write `CLAUDE.md` if missing; if present, make sure it points at root `AGENTS.md`.
-7. Build the Child Index as the template's placeholder says, unless the user scopes init to the root only.
+7. Build the Child DOX Index as the template's placeholder says, unless the user scopes init to the root only.
 8. Report the pinned sha, installed modules, every file written and every line moved or deleted.
 
 ## Update

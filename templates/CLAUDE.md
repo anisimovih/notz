@@ -1,6 +1,6 @@
 # Project Instructions
 
-## Agent docs (`AGENTS.md` hierarchy)
+## DOX (`AGENTS.md` Hierarchy)
 
 Read root `AGENTS.md` before editing. It defines repository-wide workflow, documentation rules, durable preferences, and the child-guidance hierarchy.
 
