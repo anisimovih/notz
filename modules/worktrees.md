@@ -9,6 +9,7 @@ Gated from root `AGENTS.md` → Agent Worktrees. Root names the project's worktr
 - One agent, one worktree per task; never touch another agent's worktree.
 - **Each worktree owns its gitignored caches and build state.** Never share, symlink or junction them between worktrees (two tools writing one cache corrupt it). Seed by copying, and only from a checkout no running tool is writing.
 - Relocate with `git worktree move`, not remove and re-add: it keeps the caches.
+- **Remote refs are shared by all worktrees:** a fetch anywhere moves `origin/main` under every branch. Compare or restore against the merge-base with the branch your PR targets (`git merge-base HEAD origin/<target>`, usually `main`), not the moving ref itself, or another agent's landed work leaks into your diff.
 
 ## Occupancy
 
